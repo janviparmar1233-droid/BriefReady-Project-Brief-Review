@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady – Project Brief Review",
+  "description": "Turn vague client project requests into structured, quote-verified project briefs using transparent, rule-based analysis saved locally in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
